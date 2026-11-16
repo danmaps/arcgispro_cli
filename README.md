@@ -105,8 +105,9 @@ This happens if `C:\Program Files\ArcGIS\Pro\bin` is on your PATH. Options:
 
 ## Development
 
-The CLI test/build workflow now rebuilds the bundled add-in in CI on a self-hosted
-Windows runner with ArcGIS Pro and the Pro SDK installed.
+The CLI test/build workflow uses the bundled add-in in
+`cli/arcgispro_cli/addin/ProExporter.addin`. When changing the add-in, build it
+locally and update that bundled file before packaging.
 
 To build the add-in from source locally, you'll need:
 - Visual Studio 2022 with ArcGIS Pro SDK extension
